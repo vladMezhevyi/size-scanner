@@ -1,0 +1,4 @@
+1. Run an application
+2. Receive commands from terminal
+3. React to commands
+4. Get file by path
